@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 7513186,
       "digest": "sha256:8f776b6715f71a4f85b4f66a89960f70a4c13200bc1933bb6b01c0e831fecae2",
-      "download_count": 845,
+      "download_count": 846,
       "created_at": "2026-03-19T23:58:46Z",
       "updated_at": "2026-03-19T23:58:46Z",
       "browser_download_url": "https://github.com/aurc/loggo/releases/download/v0.3.26/loggo_0.3.26_linux_amd64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7753390,
       "digest": "sha256:7b44546d33e76b394afddbb7fdec0a4bf165c24406e740aed7d2f0e5c3ab3e0c",
-      "download_count": 71,
+      "download_count": 72,
       "created_at": "2026-03-19T23:58:45Z",
       "updated_at": "2026-03-19T23:58:45Z",
       "browser_download_url": "https://github.com/aurc/loggo/releases/download/v0.3.26/loggo_0.3.26_linux_amd64.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7489029,
       "digest": "sha256:777ae3cb46fa08ac8ae9e5d76327c0aac5c927ade3d21f6e187de31a5c3dc1c7",
-      "download_count": 487,
+      "download_count": 490,
       "created_at": "2026-03-19T23:58:44Z",
       "updated_at": "2026-03-19T23:58:45Z",
       "browser_download_url": "https://github.com/aurc/loggo/releases/download/v0.3.26/loggo_0.3.26_linux_amd64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 7048636,
       "digest": "sha256:93d407be656fc123c50996cb0bd4e070607978f4662d3488c7fe5fd8076ccc47",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-03-19T23:58:44Z",
       "updated_at": "2026-03-19T23:58:45Z",
       "browser_download_url": "https://github.com/aurc/loggo/releases/download/v0.3.26/loggo_0.3.26_linux_arm64.rpm"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 7719136,
       "digest": "sha256:b76644069dcd9bebf2b7d2970204b12c4308e448f1182ededaaa8e3be19ce49e",
-      "download_count": 30,
+      "download_count": 31,
       "created_at": "2026-03-19T23:58:44Z",
       "updated_at": "2026-03-19T23:58:45Z",
       "browser_download_url": "https://github.com/aurc/loggo/releases/download/v0.3.26/loggo_0.3.26_windows_amd64.tar.gz"
